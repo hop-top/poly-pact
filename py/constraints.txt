@@ -10,7 +10,7 @@
 # environment.
 
 # Runtime
-cryptography==50.0.2
+cryptography==51.0.0
 jsonschema==4.26.0
 referencing==0.37.0
 attrs==26.1.0
