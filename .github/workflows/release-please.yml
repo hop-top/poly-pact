@@ -57,7 +57,7 @@ jobs:
     if: needs.branch-role.outputs.release == 'true'
     permissions:
       contents: read
-    uses: hop-top/.github/.github/workflows/release-please-on-push.yml@895393467cd6c819fb07a2ad88ca3e60e620be9a
+    uses: hop-top/.github/.github/workflows/release-please-on-push.yml@585976d67c3d7a55e457a5c9470b7f4f91a8c927
     secrets:
       RELEASE_BOT_APP_ID: ${{ secrets.RELEASE_BOT_APP_ID }}
       RELEASE_BOT_PRIVATE_KEY: ${{ secrets.RELEASE_BOT_PRIVATE_KEY }}
