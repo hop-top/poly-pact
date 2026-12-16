@@ -21,7 +21,7 @@ p256 = { version = "=0.14.0", default-features = false, features = ["ecdsa"] }
 regex = { version = "=1.13.1", default-features = false, features = ["std"] }
 serde = { version = "=1.0.229", features = ["derive"] }
 serde_json = { version = "=1.0.154", features = ["float_roundtrip"] }
-sha2 = "=0.11.1"
+sha2 = "=0.11.3"
 
 [[example]]
 name = "vectors"
