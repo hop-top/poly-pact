@@ -30,7 +30,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "cryptography>=50.0.2,<51",
+    "cryptography>=50.0.2,<52",
     "jsonschema>=4.26.0,<5",
     "referencing>=0.37.0,<0.38",
 ]
